@@ -15,6 +15,9 @@ Hi, my name is Niner, I'm nobody.
 
 [![9r3i Stats Github](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=9r3i&theme=github)](https://github.com/9r3i)
 
+[![9r3i Stats Github](https://github-readme-stats-one-bice.vercel.app/api?username=9r3i&show_icons=true&include_all_commits=true&count_private=true)](https://github.com/9r3i)
+
+
 
 
 ### Visitors
